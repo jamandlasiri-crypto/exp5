@@ -1,15 +1,16 @@
 pipeline {
    agent any
-stages {
-    stage('compile') {
-steps {
- sh 'javac hello.java'
+
+  stages {
+   stage('compile') {
+      steps {
+          sh 'javac hello.java'
 }
 }
-stage('run') {
-steps {
- sh 'java hello'
-}
-}
-}
+   stage('run') {
+      steps {
+          sh 'java hello'
+      }
+    }
+  }
 }
